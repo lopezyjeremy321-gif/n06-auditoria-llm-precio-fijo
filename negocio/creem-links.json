@@ -1,0 +1,26 @@
+[
+  {
+    "nombre": "LLM audit · Basic · 50% deposit",
+    "precio": 750,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_3fNDqxPu8TWveG87xKjHpF"
+  },
+  {
+    "nombre": "LLM audit · Standard · 50% deposit",
+    "precio": 1500,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_ShOjjUYU2Q0kVyGNjbf0S"
+  },
+  {
+    "nombre": "LLM audit · Complete · 50% deposit",
+    "precio": 2500,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_6EZdrKLMQNQRLxt0YoWa4M"
+  },
+  {
+    "nombre": "LLM audit · extra re-test",
+    "precio": 500,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_DTJm23KI6EZpiDUXJMct6"
+  }
+]

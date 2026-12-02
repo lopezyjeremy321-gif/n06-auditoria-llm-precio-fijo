@@ -9,3 +9,18 @@
 | 2026-12-02 | El artículo cuenta las tres corridas de PP3, incluida la que empeoró, con cifras comprobadas por un test contra `resultados.json` de PP3. | Es el contenido más creíble que existe para vender una auditoría: muestra método, honestidad y que los guardarraíles también se auditan. |
 | 2026-12-02 | El configurador abre un correo (mailto); la reserva y el pago van por Creem cuando Jeremy cree los productos. | Sin backend; CSP con `form-action 'none'`. |
 | 2026-12-02 | Fuentes: Big Shoulders Display 700, Schibsted Grotesk 400/700, Red Hat Mono 400 (OFL-1.1, Fontsource 5.3 vía jsDelivr). | Combinación no usada en otros proyectos; permiso de descargas abiertas (2026-12-02). |
+
+## 2026-12-02 · Precios aprobados y Creem
+
+- **Precios aprobados por delegación**: Jeremy delegó la aprobación en el chat el 2026-12-02 («sé tú el juez»). Se aprueban los precios ya publicados; se revisan tras el primer cliente real con horas medidas.
+- Productos creados en Creem (merchant of record, tienda Jeiperd, modo live, categoría fiscal «Digital goods or service»). Solo productos de precio fijo; lo que es «desde» o a medida sigue por presupuesto.
+- Los productos «50% deposit» se cobran dos veces: al firmar y al entregar (el mismo enlace sirve para ambos pagos).
+- La página muestra una sección «Contratar / Buy» generada por `scripts/creem.py` a partir de `negocio/creem-links.json`.
+
+| Producto | Precio | Enlace de pago |
+|---|---|---|
+| LLM audit · Basic · 50% deposit | US$750 | https://www.creem.io/payment/prod_3fNDqxPu8TWveG87xKjHpF |
+| LLM audit · Standard · 50% deposit | US$1,500 | https://www.creem.io/payment/prod_ShOjjUYU2Q0kVyGNjbf0S |
+| LLM audit · Complete · 50% deposit | US$2,500 | https://www.creem.io/payment/prod_6EZdrKLMQNQRLxt0YoWa4M |
+| LLM audit · extra re-test | US$500 | https://www.creem.io/payment/prod_DTJm23KI6EZpiDUXJMct6 |
+
