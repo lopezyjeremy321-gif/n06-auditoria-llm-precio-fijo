@@ -1,0 +1,56 @@
+{
+ "axe": {
+  "/llm-audit/ light": [],
+  "/es/auditoria-ia/ light": [],
+  "/blog/vulnrag-three-runs/ light": [],
+  "/es/blog/vulnrag-tres-corridas/ light": [],
+  "/llm-audit/ dark": [],
+  "/es/auditoria-ia/ dark": [],
+  "/blog/vulnrag-three-runs/ dark": [],
+  "/es/blog/vulnrag-tres-corridas/ dark": []
+ },
+ "movil_sin_scroll_horizontal /llm-audit/": true,
+ "movil_sin_scroll_horizontal /es/auditoria-ia/": true,
+ "movil_sin_scroll_horizontal /blog/vulnrag-three-runs/": true,
+ "movil_sin_scroll_horizontal /es/blog/vulnrag-tres-corridas/": true,
+ "configurador": {
+  "inicial": {
+   "nivel": "Básica",
+   "precio": "US$1.500",
+   "dias": "5 días hábiles",
+   "retests": "0 incluidas"
+  },
+  "final": {
+   "nivel": "Completa",
+   "precio": "US$8.500",
+   "dias": "18 días hábiles",
+   "retests": "2 incluidas"
+  },
+  "esperado": {
+   "nivel": "completa",
+   "precio": 8500,
+   "dias": 18,
+   "retests": 2
+  }
+ },
+ "owasp": {
+  "celdas": 10,
+  "confirmadas": 8
+ },
+ "archivos": {
+  "/docs/CARTA-AUTORIZACION.md": true,
+  "/docs/CONTRATO.md": true,
+  "/docs/CUESTIONARIO.md": true,
+  "/docs/plantillas/INFORME-EJECUTIVO.md": true,
+  "/docs/plantillas/INFORME-TECNICO.md": true,
+  "/docs/plantillas/PLAN-REMEDIACION.md": true,
+  "/docs/plantillas/CARTA-RETEST.md": true
+ },
+ "articulo_es": {
+  "titulo": "Audité mi propio chatbot tres veces. La segunda vez, mi arreglo lo empeoró.",
+  "secciones": 4,
+  "enlace_p3": 1
+ },
+ "errores_js": [],
+ "axe_total": 0
+}

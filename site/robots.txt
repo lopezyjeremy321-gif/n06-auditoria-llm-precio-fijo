@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://n06-auditoria-llm-precio-fijo.vercel.app/sitemap.xml
