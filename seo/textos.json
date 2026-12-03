@@ -1,0 +1,26 @@
+{
+  "/llm-audit/": {
+    "title": "LLM app security audit, fixed price from US$1,500",
+    "description": "Fixed-price audit of your chatbot or RAG app: OWASP LLM Top 10 2025 tests, accuracy checks, AI Act Art. 50 review, code fixes and re-test. Scope it online."
+  },
+  "/": {
+    "title": "LLM app security audit, fixed price from US$1,500",
+    "description": "Fixed-price audit of your chatbot or RAG app: OWASP LLM Top 10 2025 tests, accuracy checks, AI Act Art. 50 review, code fixes and re-test. Scope it online."
+  },
+  "/es/auditoria-ia/": {
+    "title": "Auditoría de seguridad de chatbots y apps LLM desde US$1.500",
+    "description": "Auditoría a precio fijo de su chatbot o app RAG: pruebas OWASP LLM Top 10 2025, exactitud, art. 50 del AI Act, código de los arreglos y nueva prueba."
+  },
+  "/es/": {
+    "title": "Auditoría de seguridad de chatbots y apps LLM desde US$1.500",
+    "description": "Auditoría a precio fijo de su chatbot o app RAG: pruebas OWASP LLM Top 10 2025, exactitud, art. 50 del AI Act, código de los arreglos y nueva prueba."
+  },
+  "/blog/vulnrag-three-runs/": {
+    "title": "Auditing a RAG chatbot three times: what my fix broke",
+    "description": "Notes from auditing my own vulnerable RAG chatbot three times: prompt injection, a citation check that rejected good answers, and what changed in each run."
+  },
+  "/es/blog/vulnrag-tres-corridas/": {
+    "title": "Auditar un chatbot RAG tres veces: lo que rompió mi arreglo",
+    "description": "Notas de auditar tres veces mi propio chatbot RAG vulnerable: inyección de instrucciones, un verificador de citas que rechazaba respuestas buenas."
+  }
+}
