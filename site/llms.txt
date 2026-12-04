@@ -1,11 +1,11 @@
-# LLM app security audit, fixed price from US$1,500
+# LLM security audit for chatbots and RAG apps
 
-> Fixed-price audit of your chatbot or RAG app: OWASP LLM Top 10 2025 tests, accuracy checks, AI Act Art. 50 review, code fixes and re-test. Scope it online.
+> Fixed-price security and accuracy audit of your chatbot or RAG app: OWASP LLM Top 10 2025 tests, code fixes and a re-test. Scope your audit online.
 
 ## Pages
-- [LLM app security audit, fixed price from US$1,500](https://n06-auditoria-llm-precio-fijo.vercel.app/llm-audit/): Fixed-price audit of your chatbot or RAG app: OWASP LLM Top 10 2025 tests, accuracy checks, AI Act Art. 50 review, code fixes and re-test. Scope it online.
+- [LLM security audit for chatbots and RAG apps | Jeiperd](https://n06-auditoria-llm-precio-fijo.vercel.app/llm-audit/): Fixed-price security and accuracy audit of your chatbot or RAG app: OWASP LLM Top 10 2025 tests, code fixes and a re-test. Scope your audit online.
 - [Auditing a RAG chatbot three times: what my fix broke](https://n06-auditoria-llm-precio-fijo.vercel.app/blog/vulnrag-three-runs/): Notes from auditing my own vulnerable RAG chatbot three times: prompt injection, a citation check that rejected good answers, and what changed in each run.
-- [Auditoría de seguridad de chatbots y apps LLM desde US$1.500](https://n06-auditoria-llm-precio-fijo.vercel.app/es/auditoria-ia/): Auditoría a precio fijo de su chatbot o app RAG: pruebas OWASP LLM Top 10 2025, exactitud, art. 50 del AI Act, código de los arreglos y nueva prueba.
+- [Auditoría de seguridad de chatbots y apps RAG | Jeiperd](https://n06-auditoria-llm-precio-fijo.vercel.app/es/auditoria-ia/): Auditoría a precio fijo de su chatbot o app RAG: seguridad y exactitud, OWASP LLM Top 10 2025, código de los arreglos y nueva prueba. Calcule el alcance.
 - [Auditar un chatbot RAG tres veces: lo que rompió mi arreglo](https://n06-auditoria-llm-precio-fijo.vercel.app/es/blog/vulnrag-tres-corridas/): Notas de auditar tres veces mi propio chatbot RAG vulnerable: inyección de instrucciones, un verificador de citas que rechazaba respuestas buenas.
 
 ## About

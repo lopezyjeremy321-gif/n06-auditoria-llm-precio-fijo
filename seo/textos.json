@@ -1,19 +1,19 @@
 {
   "/llm-audit/": {
-    "title": "LLM app security audit, fixed price from US$1,500",
-    "description": "Fixed-price audit of your chatbot or RAG app: OWASP LLM Top 10 2025 tests, accuracy checks, AI Act Art. 50 review, code fixes and re-test. Scope it online."
+    "title": "LLM security audit for chatbots and RAG apps | Jeiperd",
+    "description": "Fixed-price security and accuracy audit of your chatbot or RAG app: OWASP LLM Top 10 2025 tests, code fixes and a re-test. Scope your audit online."
   },
   "/": {
-    "title": "LLM app security audit, fixed price from US$1,500",
-    "description": "Fixed-price audit of your chatbot or RAG app: OWASP LLM Top 10 2025 tests, accuracy checks, AI Act Art. 50 review, code fixes and re-test. Scope it online."
+    "title": "LLM security audit for chatbots and RAG apps | Jeiperd",
+    "description": "Fixed-price security and accuracy audit of your chatbot or RAG app: OWASP LLM Top 10 2025 tests, code fixes and a re-test. Scope your audit online."
   },
   "/es/auditoria-ia/": {
-    "title": "Auditoría de seguridad de chatbots y apps LLM desde US$1.500",
-    "description": "Auditoría a precio fijo de su chatbot o app RAG: pruebas OWASP LLM Top 10 2025, exactitud, art. 50 del AI Act, código de los arreglos y nueva prueba."
+    "title": "Auditoría de seguridad de chatbots y apps RAG | Jeiperd",
+    "description": "Auditoría a precio fijo de su chatbot o app RAG: seguridad y exactitud, OWASP LLM Top 10 2025, código de los arreglos y nueva prueba. Calcule el alcance."
   },
   "/es/": {
-    "title": "Auditoría de seguridad de chatbots y apps LLM desde US$1.500",
-    "description": "Auditoría a precio fijo de su chatbot o app RAG: pruebas OWASP LLM Top 10 2025, exactitud, art. 50 del AI Act, código de los arreglos y nueva prueba."
+    "title": "Auditoría de seguridad de chatbots y apps RAG | Jeiperd",
+    "description": "Auditoría a precio fijo de su chatbot o app RAG: seguridad y exactitud, OWASP LLM Top 10 2025, código de los arreglos y nueva prueba. Calcule el alcance."
   },
   "/blog/vulnrag-three-runs/": {
     "title": "Auditing a RAG chatbot three times: what my fix broke",

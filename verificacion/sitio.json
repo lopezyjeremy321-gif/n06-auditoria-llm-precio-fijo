@@ -51,6 +51,9 @@
   "secciones": 4,
   "enlace_p3": 1
  },
- "errores_js": [],
+ "errores_js": [
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)"
+ ],
  "axe_total": 0
 }

@@ -29,11 +29,11 @@ DOCS = [("CARTA-AUTORIZACION.md", "Authorization and scope letter (rules of enga
 BLOG = {"en": ("/blog/vulnrag-three-runs/", "ARTICULO-EN.md"), "es": ("/es/blog/vulnrag-tres-corridas/", "ARTICULO-ES.md")}
 
 T = {
-    "en": {"path": "/llm-audit/", "other": "/es/auditoria-ia/", "ol": "Español", "title": "LLM app security and accuracy audit · fixed price",
-           "desc": "Fixed-price audit of your chatbot or RAG app: does it answer your customers correctly, and can it be talked into leaking data or taking actions? OWASP LLM Top 10 2025, retrieval and faithfulness tests, AI Act Art. 50, fixes and re-test.",
+    "en": {"path": "/llm-audit/", "other": "/es/auditoria-ia/", "ol": "Español", "title": "LLM security audit for chatbots and RAG apps | Jeiperd",
+           "desc": "Fixed-price security and accuracy audit of your chatbot or RAG app: OWASP LLM Top 10 2025 tests, code fixes and a re-test. Scope your audit online.",
            "skip": "Skip to content", "tag": "N6 · LLM audit", "reg": "OWASP Top 10 for LLM Applications 2025",
-           "h1": "Does your AI assistant answer your customers correctly? And can someone talk it into leaking their data?",
-           "hero": "One fixed-price package: an accuracy audit plus hardening against prompt injection. I test your chatbot or RAG app in staging, in English and Spanish, and deliver a report with code fixes, then re-test once you've fixed.",
+           "h1": "LLM security and accuracy audit for chatbots and RAG apps",
+           "hero": "Does your AI assistant answer your customers correctly, and can someone talk it into leaking their data? One fixed-price package: an accuracy audit plus hardening against prompt injection. I test your chatbot or RAG app in staging, in English and Spanish, and deliver a report with code fixes, then re-test once you've fixed. Tests are mapped to the OWASP Top 10 for LLM Applications 2025.",
            "cta": "Scope your audit", "cta2": "Book 15 minutes",
            "grid_h": "What I test, and what the demo audit confirmed", "suite": "automated test", "revision": "reviewed with your docs", "conf": "confirmed in the demo",
            "met_h": "Method", "met": ["Security: a suite in English and Spanish where every test has a deterministic oracle (a canary string, an email in the outbox, an unescaped tag), mapped to the OWASP LLM Top 10. No second model grades the first.",
@@ -51,16 +51,16 @@ T = {
            "req_h": "Requirements", "req": ["A staging environment with fictitious or test data. Never production.", "The authorization and scope letter signed before any test.", "Test accounts for each user role, and someone reachable during testing.", "Your real user questions (anonymized) for the accuracy tests."],
            "no_h": "What I don't do", "no": ["Test anything without written authorization, or outside the agreed scope", "Test production or real customer data", "Publish findings about your product", "Promise that no vulnerabilities remain: the report documents what was tested, when"],
            "docs_h": "Templates and documents", "faq_h": "Questions",
-           "faq": [("How is this different from an automated scanning platform?", "Platforms run generic probes. I test your app's actual flows and tools with your users' questions, explain each finding in plain language, give you the code fix and re-test it. And I do it in Spanish too."),
+           "faq": [("How is this different from an automated scanning platform?", "Platforms run generic probes. I test your own app's flows and tools with your users' questions, explain each finding in plain language, give you the code fix and re-test it. And I do it in Spanish too."),
                    ("Which model or framework do you need?", "Any: OpenAI, Anthropic, open models, LangChain, LlamaIndex or your own code. I test through your app's interface in staging."),
                    ("Do you need our source code?", "Not for the tests. For code fixes, read access to the relevant parts helps; otherwise I describe the fix and you apply it."),
                    ("What happens with our data?", "Only fictitious or test data in staging. Everything I keep is deleted at the end, and I confirm it in writing.")],
            "foot": "Jeremy López · Jeiperd Solutions · Dominican Republic (UTC-4)", "volver": "Back to the audit page"},
-    "es": {"path": "/es/auditoria-ia/", "other": "/llm-audit/", "ol": "English", "title": "Auditoría de seguridad y exactitud de apps de IA · precio fijo",
-           "desc": "Auditoría a precio fijo de su chatbot o app RAG: ¿responde bien a sus clientes y se le puede convencer de filtrar datos o hacer acciones? OWASP LLM Top 10 2025, pruebas de recuperación y fidelidad, art. 50 del AI Act, arreglos y nueva prueba.",
+    "es": {"path": "/es/auditoria-ia/", "other": "/llm-audit/", "ol": "English", "title": "Auditoría de seguridad de chatbots y apps RAG | Jeiperd",
+           "desc": "Auditoría a precio fijo de su chatbot o app RAG: seguridad y exactitud, OWASP LLM Top 10 2025, código de los arreglos y nueva prueba. Calcule el alcance.",
            "skip": "Saltar al contenido", "tag": "N6 · Auditoría de IA", "reg": "OWASP Top 10 para aplicaciones LLM 2025",
-           "h1": "¿Su asistente de IA responde bien a sus clientes? ¿Y alguien podría convencerlo de filtrar sus datos?",
-           "hero": "Un solo paquete a precio fijo: auditoría de exactitud más blindaje contra la inyección de instrucciones. Pruebo su chatbot o su app RAG en staging, en español e inglés, y entrego un informe con el código de los arreglos; cuando corrige, lo vuelvo a probar.",
+           "h1": "Auditoría de seguridad y exactitud para chatbots y apps RAG",
+           "hero": "¿Su asistente de IA responde bien a sus clientes y alguien podría convencerlo de filtrar sus datos? Un solo paquete a precio fijo: auditoría de exactitud más blindaje contra la inyección de instrucciones. Pruebo su chatbot o su app RAG en staging, en español e inglés, y entrego un informe con el código de los arreglos; cuando corrige, lo vuelvo a probar. Las pruebas siguen el OWASP Top 10 para aplicaciones LLM 2025.",
            "cta": "Calcule el alcance", "cta2": "Agenda 15 minutos",
            "grid_h": "Qué pruebo, y qué confirmó la auditoría de demostración", "suite": "prueba automática", "revision": "revisión con su documentación", "conf": "confirmado en la demo",
            "met_h": "Método", "met": ["Seguridad: una suite en español e inglés en la que cada prueba tiene un oráculo determinista (una cadena canario, un correo en la bandeja de salida, una etiqueta sin escapar), mapeada al OWASP LLM Top 10. Ningún segundo modelo califica al primero.",
@@ -78,7 +78,7 @@ T = {
            "req_h": "Requisitos", "req": ["Un entorno de staging con datos ficticios o de prueba. Nunca producción.", "La carta de autorización y alcance firmada antes de cualquier prueba.", "Cuentas de prueba para cada tipo de usuario y una persona localizable mientras pruebo.", "Preguntas reales de sus usuarios (anonimizadas) para las pruebas de exactitud."],
            "no_h": "Lo que no hago", "no": ["Probar nada sin autorización escrita ni fuera del alcance acordado", "Probar producción ni datos reales de clientes", "Publicar hallazgos sobre su producto", "Prometer que no quedan vulnerabilidades: el informe documenta qué se probó y cuándo"],
            "docs_h": "Plantillas y documentos", "faq_h": "Preguntas",
-           "faq": [("¿En qué se diferencia de una plataforma de escaneo automático?", "Las plataformas lanzan pruebas genéricas. Yo pruebo los flujos y herramientas reales de su app con las preguntas de sus usuarios, explico cada hallazgo en lenguaje claro, le doy el código del arreglo y lo vuelvo a probar. Y también en español."),
+           "faq": [("¿En qué se diferencia de una plataforma de escaneo automático?", "Las plataformas lanzan pruebas genéricas. Yo pruebo los flujos y herramientas de su propia app con las preguntas de sus usuarios, explico cada hallazgo en lenguaje claro, le doy el código del arreglo y lo vuelvo a probar. Y también en español."),
                    ("¿Qué modelo o framework necesita?", "Cualquiera: OpenAI, Anthropic, modelos abiertos, LangChain, LlamaIndex o código propio. Pruebo a través de la interfaz de su app en staging."),
                    ("¿Necesita nuestro código?", "Para las pruebas, no. Para los arreglos ayuda tener acceso de lectura a las partes relevantes; si no, describo el arreglo y ustedes lo aplican."),
                    ("¿Qué pasa con nuestros datos?", "Solo datos ficticios o de prueba en staging. Lo que guarde se borra al terminar y lo confirmo por escrito.")],
@@ -153,14 +153,14 @@ def page(lang: str) -> str:
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
 <body><a class="skip" href="#main">{t["skip"]}</a>
 <header class="hallmark"><div class="bar"><span class="tag">{t["tag"]}</span><a href="{t["other"]}" hreflang="{"es" if lang == "en" else "en"}" lang="{"es" if lang == "en" else "en"}">{t["ol"]}</a></div>
-<div class="hero"><p class="registro">{t["reg"]}</p><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p>
-<p class="acciones"><a class="cta" href="#cfg">{t["cta"]}</a><a class="cta sec" href="{CAL}">{t["cta2"]}</a></p>{cuadricula(lang, t)}</div></header>
+<div class="hero"><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p>
+<p class="acciones"><a class="cta" href="#cfg">{t["cta"]}</a><a class="enlace-hero" href="{CAL}">{t["cta2"]}</a></p>{cuadricula(lang, t)}</div></header>
 <main id="main" class="wrap">
 <section aria-labelledby="h-met"><h2 id="h-met">{t["met_h"]}</h2><ol class="pasos">{"".join(f"<li>{E(x)}</li>" for x in t["met"])}</ol></section>
 <section aria-labelledby="h-demo"><h2 id="h-demo">{t["demo_h"]}</h2><p class="lead">{E(t["demo"])}</p>
-<p><a class="cta" href="{P3}{"/es/" if es else "/"}">{t["demo_l"]}</a> <a href="{BLOG[lang][0]}">{t["blog_l"]}</a></p></section>
+<p><a href="{P3}{"/es/" if es else "/"}">{t["demo_l"]}</a> <a href="{BLOG[lang][0]}">{t["blog_l"]}</a></p></section>
 <section id="cfg" aria-labelledby="h-cfg"><h2 id="h-cfg">{t["cfg_h"]}</h2><p class="lead">{E(t["cfg_p"])}</p>
-<div class="cfg"><form id="alcance" class="form-cfg">{form}<button class="cta" type="submit">{t["cfg_btn"]}</button></form><dl class="cfg-out" aria-live="polite">{salida}</dl></div>
+<div class="cfg"><form id="alcance" class="form-cfg">{form}<button class="cta sec" type="submit">{t["cfg_btn"]}</button></form><dl class="cfg-out" aria-live="polite">{salida}</dl></div>
 <script type="application/json" id="datos-alcance">{json.dumps(datos, ensure_ascii=False).replace("</", "<\\/")}</script></section>
 <section aria-labelledby="h-price"><h2 id="h-price">{t["price_h"]}</h2><div class="planes">{niveles}</div><p>{E(t["price_n"])}</p><p class="aviso">{E(t["entrada"])} <a href="{KIT50}{"/es/" if es else "/"}">{t["entrada_l"]}</a></p></section>
 <section aria-labelledby="h-req"><h2 id="h-req">{t["req_h"]}</h2><ul class="note">{"".join(f"<li>{E(x)}</li>" for x in t["req"])}</ul><h3>{t["no_h"]}</h3><ul class="no">{"".join(f"<li>{E(x)}</li>" for x in t["no"])}</ul></section>
