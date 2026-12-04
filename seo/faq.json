@@ -1,0 +1,18 @@
+{
+  "/": [
+    {"q": "How much does a fixed-price security audit of a customer-facing chatbot cost?", "a": "The Basic tier is US$1,500 for one chat-only app. Standard is US$3,000 and adds tools and agents, and Complete is US$5,000 and adds multi-user RAG per-document authorization tests."},
+    {"q": "How is payment split for the LLM app audit, is there a deposit?", "a": "Each tier is paid as a 50% deposit when work starts and the other 50% on delivery, through Creem's secure checkout. For the Basic tier that means US$750 twice."},
+    {"q": "What do I need to provide before you can test our RAG app or chatbot?", "a": "A staging environment with fictitious or test data, the signed authorization and scope letter, test accounts for each user role, someone reachable during testing, and anonymized real user questions for the accuracy tests."},
+    {"q": "Does the LLM audit check the EU AI Act Article 50 notice in our chatbot?", "a": "Yes, every tier includes an AI Act Art. 50 check: whether the chat says it is an AI before the first message and whether there is an auditable log."},
+    {"q": "What does the LLM security audit report include?", "a": "An executive summary, each finding with reproduction, impact, severity and a code fix, a prioritized remediation plan and a re-test. One re-test is included from the Standard tier, and extra re-tests are US$500."},
+    {"q": "How much more does it cost to audit a second chatbot or AI assistant?", "a": "Each additional app adds 60% of the tier price."}
+  ],
+  "/es/": [
+    {"q": "¿Cuánto cuesta una auditoría de seguridad a precio fijo de un chatbot para clientes?", "a": "El nivel Básica cuesta US$1.500 para una app de solo chat. Estándar cuesta US$3.000 y añade herramientas y agentes, y Completa cuesta US$5.000 y añade pruebas de autorización por documento en RAG multiusuario."},
+    {"q": "¿Cómo se paga la auditoría de la app LLM, hay que dejar un depósito?", "a": "Cada nivel se paga con un depósito del 50 % al empezar y el otro 50 % a la entrega, con el pago seguro de Creem. En el nivel Básica son dos pagos de US$750."},
+    {"q": "¿Qué tengo que preparar antes de que pruebe nuestra app RAG o nuestro chatbot?", "a": "Un entorno de staging con datos ficticios o de prueba, la carta de autorización y alcance firmada, cuentas de prueba para cada tipo de usuario, una persona localizable durante las pruebas y preguntas reales de sus usuarios, anonimizadas, para las pruebas de exactitud."},
+    {"q": "¿La auditoría revisa el aviso del artículo 50 del AI Act en nuestro chatbot?", "a": "Sí, todos los niveles incluyen la comprobación del art. 50 del AI Act: si el chat avisa de que es una IA antes del primer mensaje y si hay un registro auditable."},
+    {"q": "¿Qué incluye el informe de la auditoría de seguridad de la app LLM?", "a": "Un resumen ejecutivo, cada hallazgo con reproducción, impacto, gravedad y el código del arreglo, un plan de remediación priorizado y una nueva prueba. Desde el nivel Estándar se incluye una nueva prueba, y cada nueva prueba adicional cuesta US$500."},
+    {"q": "¿Cuánto más cuesta auditar un segundo chatbot o asistente de IA?", "a": "Cada app adicional suma el 60 % del precio del nivel."}
+  ]
+}
