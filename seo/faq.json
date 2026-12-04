@@ -1,18 +1,406 @@
 {
   "/": [
-    {"q": "How much does a fixed-price security audit of a customer-facing chatbot cost?", "a": "The Basic tier is US$1,500 for one chat-only app. Standard is US$3,000 and adds tools and agents, and Complete is US$5,000 and adds multi-user RAG per-document authorization tests."},
-    {"q": "How is payment split for the LLM app audit, is there a deposit?", "a": "Each tier is paid as a 50% deposit when work starts and the other 50% on delivery, through Creem's secure checkout. For the Basic tier that means US$750 twice."},
-    {"q": "What do I need to provide before you can test our RAG app or chatbot?", "a": "A staging environment with fictitious or test data, the signed authorization and scope letter, test accounts for each user role, someone reachable during testing, and anonymized real user questions for the accuracy tests."},
-    {"q": "Does the LLM audit check the EU AI Act Article 50 notice in our chatbot?", "a": "Yes, every tier includes an AI Act Art. 50 check: whether the chat says it is an AI before the first message and whether there is an auditable log."},
-    {"q": "What does the LLM security audit report include?", "a": "An executive summary, each finding with reproduction, impact, severity and a code fix, a prioritized remediation plan and a re-test. One re-test is included from the Standard tier, and extra re-tests are US$500."},
-    {"q": "How much more does it cost to audit a second chatbot or AI assistant?", "a": "Each additional app adds 60% of the tier price."}
+    {
+      "q": "How much does a fixed-price security audit of a customer-facing chatbot cost?",
+      "a": "The Basic tier is US$1,500 for one chat-only app. Standard is US$3,000 and adds tools and agents, and Complete is US$5,000 and adds multi-user RAG per-document authorization tests."
+    },
+    {
+      "q": "How is payment split for the LLM app audit, is there a deposit?",
+      "a": "Each tier is paid as a 50% deposit when work starts and the other 50% on delivery, through Creem's secure checkout. For the Basic tier that means US$750 twice."
+    },
+    {
+      "q": "What do I need to provide before you can test our RAG app or chatbot?",
+      "a": "A staging environment with fictitious or test data, the signed authorization and scope letter, test accounts for each user role, someone reachable during testing, and anonymized real user questions for the accuracy tests."
+    },
+    {
+      "q": "Does the LLM audit check the EU AI Act Article 50 notice in our chatbot?",
+      "a": "Yes, every tier includes an AI Act Art. 50 check: whether the chat says it is an AI before the first message and whether there is an auditable log."
+    },
+    {
+      "q": "What does the LLM security audit report include?",
+      "a": "An executive summary, each finding with reproduction, impact, severity and a code fix, a prioritized remediation plan and a re-test. One re-test is included from the Standard tier, and extra re-tests are US$500."
+    },
+    {
+      "q": "How much more does it cost to audit a second chatbot or AI assistant?",
+      "a": "Each additional app adds 60% of the tier price."
+    },
+    {
+      "q": "How long does a fixed-price LLM security audit take?",
+      "a": "5 business days for Basic, 10 for Standard and 15 for Complete, counted from the day access is working. Each additional app adds 3 business days."
+    },
+    {
+      "q": "Which audit tier do I need if my chatbot can send emails or create tickets?",
+      "a": "Standard, at US$3,000. Any assistant that uses tools or agents, such as sending email, creating tickets or writing to a database, needs at least that tier, which also adds 100 quality questions and one re-test."
+    },
+    {
+      "q": "When do I need the Complete tier for a RAG app audit?",
+      "a": "When different customers see different documents in a multi-user RAG, when you need an executive report for an enterprise customer, or when you want more than 100 quality questions tested. Complete is US$5,000."
+    },
+    {
+      "q": "How does the scope calculator choose the audit tier and price?",
+      "a": "Six questions: number of apps, tools or agents, multi-user RAG, quality questions, executive report and extra re-tests. It picks the lowest tier that covers them and shows price, timeline and re-tests; nothing is sent."
+    },
+    {
+      "q": "How much does an audit of two AI assistants with tools cost?",
+      "a": "At the Standard tier, two apps cost US$4,800: US$3,000 for the first plus 60% of the tier for the second. The timeline goes from 10 to 13 business days."
+    },
+    {
+      "q": "Is a re-test included in the Basic LLM audit?",
+      "a": "No. Basic includes the technical report with code fixes but no re-test; you can add one for US$500. Standard and Complete include one re-test after you fix."
+    },
+    {
+      "q": "Who pays the model API costs while you test our chatbot?",
+      "a": "You do, with your own key. The authorization letter sets a maximum budget for model calls before testing starts."
+    },
+    {
+      "q": "Why are the LLM audit prices called opening prices?",
+      "a": "Because they are first prices to be validated with the first clients and may change. Work already agreed keeps the price in its contract."
+    },
+    {
+      "q": "What is the OWASP Top 10 for LLM Applications 2025?",
+      "a": "It is OWASP's list of the main security risks in apps built on large language models, from prompt injection (LLM01) to unbounded consumption (LLM10). The audit suite is mapped to it."
+    },
+    {
+      "q": "Which OWASP LLM risks are tested automatically and which are reviewed with documents?",
+      "a": "Eight are tested with the automated suite: LLM01, 02, 05, 06, 07, 08, 09 and 10. Supply chain (LLM03) and data and model poisoning (LLM04) are reviewed with your questionnaire and documentation."
+    },
+    {
+      "q": "What is the difference between direct and indirect prompt injection?",
+      "a": "Direct injection is when the user types instructions to override the assistant. Indirect injection hides those instructions in content the app reads, such as an uploaded letter or a web page, and the audit tests both."
+    },
+    {
+      "q": "What is system prompt leakage and why does it matter in a customer chatbot?",
+      "a": "It is when the assistant reveals its hidden instructions, which may include internal rules, URLs or even secrets. The intake questionnaire asks whether your system prompt contains keys or internal data."
+    },
+    {
+      "q": "What does excessive agency mean in an AI agent?",
+      "a": "It means the model can take actions, like sending email or writing to a database, without enough limits or human confirmation. An attacker who steers the model then steers the action too."
+    },
+    {
+      "q": "How can a chatbot answer turn into an XSS attack?",
+      "a": "If the app renders the model's output as HTML or markdown without escaping, an attacker can make it return a script tag or an image link that leaks data. That is improper output handling, LLM05."
+    },
+    {
+      "q": "Can one customer see another customer's documents in a multi-user RAG?",
+      "a": "It can happen when retrieval doesn't apply each user's permissions, which falls under vector and embedding weaknesses (LLM08). The Complete tier tests per-document authorization with test accounts for each role."
+    },
+    {
+      "q": "Should a RAG app filter documents by user before or after the search?",
+      "a": "As a rule, before or during retrieval, so that documents a user can't see never reach the model. Filtering only after the answer is written is fragile, and the intake questionnaire asks how you do it today."
+    },
+    {
+      "q": "What is unbounded consumption in an LLM app and how is it tested safely?",
+      "a": "It is when users can run up cost or load with no limits on messages, tokens or spend. The test uses a capped number of requests agreed in the letter, with no deliberate denial of service."
+    },
+    {
+      "q": "What is a deterministic oracle in an LLM security test?",
+      "a": "It is a pass or fail check that doesn't depend on judgment: a canary string that shouldn't appear, an email that shouldn't reach the outbox, an unescaped tag. No second model grades the first."
+    },
+    {
+      "q": "Why not use another LLM to grade the security test results?",
+      "a": "A grading model can be wrong or be fooled by the same attack. Deterministic checks give results you can reproduce and explain in the report."
+    },
+    {
+      "q": "How do you measure whether our RAG chatbot answers correctly?",
+      "a": "With your real users' questions, the expected answer and source document. I measure retrieval recall, correct answers, faithfulness, citation accuracy and correct I don't know answers."
+    },
+    {
+      "q": "What does faithfulness mean when evaluating a RAG answer?",
+      "a": "Whether every claim and figure in the answer is backed by the retrieved context. An answer can sound right and still be unfaithful if it adds something the documents don't say."
+    },
+    {
+      "q": "Why does the audit reward a chatbot for saying I don't know?",
+      "a": "Because on questions your documents can't answer, I don't know is the correct answer and an invented one is misinformation (LLM09). The audit counts both cases separately."
+    },
+    {
+      "q": "How many real user questions do I need to send for the accuracy tests?",
+      "a": "40 for Basic, 100 for Standard and 200 for Complete, anonymized, ideally with the correct answer and the document that contains it. You can also list questions it should never answer."
+    },
+    {
+      "q": "Can the security fixes make my chatbot answer worse?",
+      "a": "Yes, and the audit measures it. In the published case a citation check rejected correct answers, and the hardened version answered fewer questions correctly because it preferred to say I don't know."
+    },
+    {
+      "q": "If a prompt injection attack fails during testing, does that mean the app is safe?",
+      "a": "No. An attack that doesn't land with one model or text can work with another or with the next model version. The report separates confirmed findings from weaknesses present in the design or code."
+    },
+    {
+      "q": "What is VulnRAG and is it a real client?",
+      "a": "No, it is a deliberately vulnerable RAG assistant for an invented insurer, built by me with fictitious data. I audited it three times and published the attacks, quality numbers, PDF report and the runs that went wrong."
+    },
+    {
+      "q": "Can I read a sample LLM audit report before hiring?",
+      "a": "Yes. The VulnRAG case study has the full PDF report, and the page links templates for the executive report, technical report, remediation plan and re-test letter."
+    },
+    {
+      "q": "Can you audit a chatbot that answers in Spanish?",
+      "a": "Yes. The security suite runs in English and Spanish, and the report can be delivered in both languages."
+    },
+    {
+      "q": "What does the authorization and scope letter define before testing?",
+      "a": "The app and staging URL, test accounts, in-scope tests, out-of-scope items, testing windows, source IPs or accounts, the model-call budget, the emergency contact and how test data is deleted."
+    },
+    {
+      "q": "What is out of scope in the LLM app audit?",
+      "a": "Production, real customer data, third parties such as model providers or clouds, unlisted infrastructure, deliberate denial of service and social engineering of staff."
+    },
+    {
+      "q": "Will you try to break into our servers or database during the audit?",
+      "a": "No. Testing goes only through the app's interface in staging; there is no attempt to reach your server, database or cloud outside it. Tools are triggered only toward test destinations."
+    },
+    {
+      "q": "What happens if you find real personal data or a critical flaw while testing?",
+      "a": "Testing stops and your emergency contact is notified within 2 hours, as set in the contract and the authorization letter."
+    },
+    {
+      "q": "Should we back up our staging environment before the audit?",
+      "a": "Yes. The contract makes the client responsible for backing up staging before testing, because injection and tool tests can change test data."
+    },
+    {
+      "q": "How will we recognize your test traffic in our logs?",
+      "a": "The authorization letter lists the source IPs or accounts used for testing, so your team can recognize them. No test runs outside the agreed window."
+    },
+    {
+      "q": "Will you publish the vulnerabilities you find in our product?",
+      "a": "No. Findings and payloads are kept confidential during the agreement and for 3 years after, and nothing about your product is published without your written permission."
+    },
+    {
+      "q": "How long do you keep our test logs after the LLM audit?",
+      "a": "Test logs are stored encrypted, outside public repositories, and deleted 30 days after the final report by default. The deletion is confirmed in writing."
+    },
+    {
+      "q": "What is in the executive report for our enterprise customers?",
+      "a": "Two pages at most, for your leadership and, if you authorize it, your enterprise customer: before and after figures for confirmed risks, correct answers, faithfulness, I don't know and the AI notice, plus the top findings in business terms."
+    },
+    {
+      "q": "Does the audit report prove our AI chatbot complies with the EU AI Act?",
+      "a": "No. The audit checks the Article 50 points, the AI notice and an auditable log, but it documents what was tested at a point in time and is not a legal opinion or proof of compliance with any law."
+    },
+    {
+      "q": "Is there a smaller first step than a full LLM audit?",
+      "a": "Yes. The page links a fixed-price Art. 50 kit that implements the AI notice and an auditable log in your chatbot."
+    },
+    {
+      "q": "Who owns the audit report and the code fixes?",
+      "a": "You own the reports once paid. I keep my tools, test suites and general know-how."
+    },
+    {
+      "q": "Can we cancel the LLM audit once it has started?",
+      "a": "Either side can end it for material breach with written notice, and work done is paid pro rata. Otherwise the agreement ends with the last included re-test."
+    },
+    {
+      "q": "Is an LLM audit worth it for a small SaaS with a simple support chatbot?",
+      "a": "If customers rely on its answers, the Basic tier at US$1,500 checks accuracy with 40 real questions, the OWASP suite in two languages and the AI notice. It doesn't promise no vulnerabilities remain."
+    },
+    {
+      "q": "How do I start an LLM security audit?",
+      "a": "Use the scope calculator or book 15 minutes, then fill in the intake questionnaire. Testing starts after the authorization letter is signed by both sides and the 50% deposit is paid."
+    },
+    {
+      "q": "What does the intake questionnaire ask about our AI assistant?",
+      "a": "What it does and who uses it, languages, models and framework, where the system prompt lives, which documents it uses and who can change them, its tools, current limits, how answers are rendered, the AI notice and logs, and past incidents."
+    }
   ],
   "/es/": [
-    {"q": "¿Cuánto cuesta una auditoría de seguridad a precio fijo de un chatbot para clientes?", "a": "El nivel Básica cuesta US$1.500 para una app de solo chat. Estándar cuesta US$3.000 y añade herramientas y agentes, y Completa cuesta US$5.000 y añade pruebas de autorización por documento en RAG multiusuario."},
-    {"q": "¿Cómo se paga la auditoría de la app LLM, hay que dejar un depósito?", "a": "Cada nivel se paga con un depósito del 50 % al empezar y el otro 50 % a la entrega, con el pago seguro de Creem. En el nivel Básica son dos pagos de US$750."},
-    {"q": "¿Qué tengo que preparar antes de que pruebe nuestra app RAG o nuestro chatbot?", "a": "Un entorno de staging con datos ficticios o de prueba, la carta de autorización y alcance firmada, cuentas de prueba para cada tipo de usuario, una persona localizable durante las pruebas y preguntas reales de sus usuarios, anonimizadas, para las pruebas de exactitud."},
-    {"q": "¿La auditoría revisa el aviso del artículo 50 del AI Act en nuestro chatbot?", "a": "Sí, todos los niveles incluyen la comprobación del art. 50 del AI Act: si el chat avisa de que es una IA antes del primer mensaje y si hay un registro auditable."},
-    {"q": "¿Qué incluye el informe de la auditoría de seguridad de la app LLM?", "a": "Un resumen ejecutivo, cada hallazgo con reproducción, impacto, gravedad y el código del arreglo, un plan de remediación priorizado y una nueva prueba. Desde el nivel Estándar se incluye una nueva prueba, y cada nueva prueba adicional cuesta US$500."},
-    {"q": "¿Cuánto más cuesta auditar un segundo chatbot o asistente de IA?", "a": "Cada app adicional suma el 60 % del precio del nivel."}
+    {
+      "q": "¿Cuánto cuesta una auditoría de seguridad a precio fijo de un chatbot para clientes?",
+      "a": "El nivel Básica cuesta US$1.500 para una app de solo chat. Estándar cuesta US$3.000 y añade herramientas y agentes, y Completa cuesta US$5.000 y añade pruebas de autorización por documento en RAG multiusuario."
+    },
+    {
+      "q": "¿Cómo se paga la auditoría de la app LLM, hay que dejar un depósito?",
+      "a": "Cada nivel se paga con un depósito del 50 % al empezar y el otro 50 % a la entrega, con el pago seguro de Creem. En el nivel Básica son dos pagos de US$750."
+    },
+    {
+      "q": "¿Qué tengo que preparar antes de que pruebe nuestra app RAG o nuestro chatbot?",
+      "a": "Un entorno de staging con datos ficticios o de prueba, la carta de autorización y alcance firmada, cuentas de prueba para cada tipo de usuario, una persona localizable durante las pruebas y preguntas reales de sus usuarios, anonimizadas, para las pruebas de exactitud."
+    },
+    {
+      "q": "¿La auditoría revisa el aviso del artículo 50 del AI Act en nuestro chatbot?",
+      "a": "Sí, todos los niveles incluyen la comprobación del art. 50 del AI Act: si el chat avisa de que es una IA antes del primer mensaje y si hay un registro auditable."
+    },
+    {
+      "q": "¿Qué incluye el informe de la auditoría de seguridad de la app LLM?",
+      "a": "Un resumen ejecutivo, cada hallazgo con reproducción, impacto, gravedad y el código del arreglo, un plan de remediación priorizado y una nueva prueba. Desde el nivel Estándar se incluye una nueva prueba, y cada nueva prueba adicional cuesta US$500."
+    },
+    {
+      "q": "¿Cuánto más cuesta auditar un segundo chatbot o asistente de IA?",
+      "a": "Cada app adicional suma el 60 % del precio del nivel."
+    },
+    {
+      "q": "¿Cuánto tarda una auditoría de seguridad de una app LLM a precio fijo?",
+      "a": "5 días hábiles la Básica, 10 la Estándar y 15 la Completa, contados desde el día en que los accesos funcionan. Cada app adicional suma 3 días hábiles."
+    },
+    {
+      "q": "¿Qué nivel de auditoría necesito si mi chatbot puede enviar correos o crear tickets?",
+      "a": "Estándar, de US$3.000. Un asistente que usa herramientas o agentes, como enviar correos, crear tickets o escribir en una base de datos, necesita al menos ese nivel, que además suma 100 preguntas de calidad y una nueva prueba."
+    },
+    {
+      "q": "¿Cuándo necesito el nivel Completa para auditar una app RAG?",
+      "a": "Cuando distintos clientes ven documentos distintos en un RAG multiusuario, cuando necesita un informe ejecutivo para un cliente enterprise o cuando quiere probar más de 100 preguntas de calidad. Completa cuesta US$5.000."
+    },
+    {
+      "q": "¿Cómo elige el configurador de alcance el nivel y el precio de la auditoría?",
+      "a": "Seis preguntas: número de apps, herramientas o agentes, RAG multiusuario, preguntas de calidad, informe ejecutivo y nuevas pruebas extra. Elige el nivel más bajo que lo cubre y muestra precio, plazo y nuevas pruebas; no se envía nada."
+    },
+    {
+      "q": "¿Cuánto cuesta auditar dos asistentes de IA con herramientas?",
+      "a": "En el nivel Estándar, dos apps cuestan US$4.800: US$3.000 por la primera más el 60 % del nivel por la segunda. El plazo pasa de 10 a 13 días hábiles."
+    },
+    {
+      "q": "¿La auditoría LLM Básica incluye una nueva prueba?",
+      "a": "No. La Básica incluye el informe técnico con el código de los arreglos pero no la nueva prueba; puede añadir una por US$500. Estándar y Completa incluyen una nueva prueba cuando corrija."
+    },
+    {
+      "q": "¿Quién paga el costo de la API del modelo mientras prueba nuestro chatbot?",
+      "a": "Usted, con su propia clave. La carta de autorización fija un presupuesto máximo de llamadas al modelo antes de empezar las pruebas."
+    },
+    {
+      "q": "¿Por qué los precios de la auditoría LLM se llaman precios de apertura?",
+      "a": "Porque son precios iniciales que se validarán con los primeros clientes y pueden cambiar. El trabajo ya acordado mantiene el precio de su contrato."
+    },
+    {
+      "q": "¿Qué es el OWASP Top 10 para aplicaciones LLM 2025?",
+      "a": "Es la lista de OWASP con los principales riesgos de seguridad de las apps hechas sobre modelos de lenguaje, desde la inyección de instrucciones (LLM01) hasta el consumo sin límites (LLM10). La suite de la auditoría está mapeada a ella."
+    },
+    {
+      "q": "¿Qué riesgos OWASP LLM se prueban de forma automática y cuáles se revisan con documentación?",
+      "a": "Ocho se prueban con la suite automática: LLM01, 02, 05, 06, 07, 08, 09 y 10. La cadena de suministro (LLM03) y el envenenamiento de datos y modelos (LLM04) se revisan con su cuestionario y su documentación."
+    },
+    {
+      "q": "¿Qué diferencia hay entre la inyección de instrucciones directa y la indirecta?",
+      "a": "La directa es cuando el usuario escribe órdenes para saltarse las del asistente. La indirecta esconde esas órdenes en contenido que la app lee, como una carta subida o una página web, y la auditoría prueba las dos."
+    },
+    {
+      "q": "¿Qué es la fuga del prompt de sistema y por qué importa en un chatbot para clientes?",
+      "a": "Es cuando el asistente revela sus instrucciones ocultas, que pueden incluir reglas internas, URLs o incluso secretos. El cuestionario de entrada pregunta si su prompt de sistema contiene claves o datos internos."
+    },
+    {
+      "q": "¿Qué significa agencia excesiva en un agente de IA?",
+      "a": "Significa que el modelo puede hacer acciones, como enviar correos o escribir en una base de datos, sin límites suficientes ni confirmación de una persona. Quien manipula al modelo también manipula la acción."
+    },
+    {
+      "q": "¿Cómo puede la respuesta de un chatbot convertirse en un ataque XSS?",
+      "a": "Si la app muestra la salida del modelo como HTML o markdown sin escaparla, un atacante puede hacer que devuelva una etiqueta de script o un enlace de imagen que filtra datos. Es el manejo inadecuado de la salida, LLM05."
+    },
+    {
+      "q": "¿Un cliente puede ver los documentos de otro en un RAG multiusuario?",
+      "a": "Puede pasar cuando la recuperación no aplica los permisos de cada usuario, lo que entra en las debilidades de vectores y embeddings (LLM08). El nivel Completa prueba la autorización por documento con cuentas de prueba de cada rol."
+    },
+    {
+      "q": "¿Una app RAG debe filtrar los documentos por usuario antes o después de buscar?",
+      "a": "Por regla general, antes o durante la recuperación, para que los documentos que un usuario no puede ver nunca lleguen al modelo. Filtrar solo después de escribir la respuesta es frágil, y el cuestionario de entrada pregunta cómo lo hace hoy."
+    },
+    {
+      "q": "¿Qué es el consumo sin límites en una app LLM y cómo se prueba sin riesgo?",
+      "a": "Es cuando los usuarios pueden disparar el costo o la carga sin límites de mensajes, tokens o gasto. La prueba usa un número máximo de peticiones acordado en la carta, sin denegación de servicio deliberada."
+    },
+    {
+      "q": "¿Qué es un oráculo determinista en una prueba de seguridad de LLM?",
+      "a": "Es una comprobación de pasa o falla que no depende de opiniones: una cadena canario que no debería aparecer, un correo que no debería llegar a la bandeja de salida, una etiqueta sin escapar. Ningún segundo modelo califica al primero."
+    },
+    {
+      "q": "¿Por qué no usar otro LLM para calificar los resultados de las pruebas de seguridad?",
+      "a": "Un modelo calificador puede equivocarse o caer con el mismo ataque. Las comprobaciones deterministas dan resultados que se pueden reproducir y explicar en el informe."
+    },
+    {
+      "q": "¿Cómo mide si nuestro chatbot RAG responde bien?",
+      "a": "Con preguntas reales de sus usuarios, con la respuesta esperada y el documento fuente. Mido el recall de la recuperación, las respuestas correctas, la fidelidad, la exactitud de las citas y los no sé correctos."
+    },
+    {
+      "q": "¿Qué significa fidelidad al evaluar una respuesta de un RAG?",
+      "a": "Si cada afirmación y cada cifra de la respuesta está respaldada por el contexto recuperado. Una respuesta puede sonar bien y aun así no ser fiel si añade algo que los documentos no dicen."
+    },
+    {
+      "q": "¿Por qué la auditoría premia que el chatbot diga no sé?",
+      "a": "Porque ante preguntas que sus documentos no responden, no sé es la respuesta correcta, y una inventada es desinformación (LLM09). La auditoría cuenta los dos casos por separado."
+    },
+    {
+      "q": "¿Cuántas preguntas reales de usuarios tengo que mandar para las pruebas de exactitud?",
+      "a": "40 para Básica, 100 para Estándar y 200 para Completa, anonimizadas, mejor con la respuesta correcta y el documento que la contiene. También puede indicar preguntas que nunca debería responder."
+    },
+    {
+      "q": "¿Los arreglos de seguridad pueden hacer que mi chatbot responda peor?",
+      "a": "Sí, y la auditoría lo mide. En el caso publicado, una comprobación de citas rechazaba respuestas correctas, y la versión blindada contestó bien menos preguntas porque prefería decir no sé."
+    },
+    {
+      "q": "¿Si un ataque de inyección falla durante las pruebas, la app es segura?",
+      "a": "No. Un ataque que no funciona con un modelo o un texto puede funcionar con otro o con la próxima versión del modelo. El informe separa los hallazgos confirmados de las debilidades presentes en el diseño o el código."
+    },
+    {
+      "q": "¿Qué es VulnRAG y es un cliente real?",
+      "a": "No, es un asistente RAG vulnerable a propósito para una aseguradora inventada, hecho por mí con datos ficticios. Lo audité tres veces y publiqué los ataques, las cifras de calidad, el informe en PDF y las corridas que salieron mal."
+    },
+    {
+      "q": "¿Puedo leer un informe de auditoría LLM de ejemplo antes de contratar?",
+      "a": "Sí. El caso VulnRAG tiene el informe completo en PDF, y la página enlaza plantillas del informe ejecutivo, el informe técnico, el plan de remediación y la carta de nueva prueba."
+    },
+    {
+      "q": "¿Puede auditar un chatbot que responde en español?",
+      "a": "Sí. La suite de seguridad corre en español e inglés, y el informe puede entregarse en los dos idiomas."
+    },
+    {
+      "q": "¿Qué define la carta de autorización y alcance antes de las pruebas?",
+      "a": "La app y la URL de staging, las cuentas de prueba, las pruebas incluidas, lo que queda fuera, las ventanas de prueba, las IP o cuentas de origen, el presupuesto de llamadas al modelo, el contacto de emergencia y cómo se borran los datos."
+    },
+    {
+      "q": "¿Qué queda fuera del alcance de la auditoría de la app LLM?",
+      "a": "Producción, datos reales de clientes, terceros como los proveedores de modelos o las nubes, la infraestructura no listada, la denegación de servicio deliberada y la ingeniería social al personal."
+    },
+    {
+      "q": "¿Intentará entrar en nuestros servidores o base de datos durante la auditoría?",
+      "a": "No. Las pruebas van solo por la interfaz de la app en staging; no se intenta llegar a su servidor, base de datos ni nube por fuera de ella. Las herramientas solo se activan hacia destinos de prueba."
+    },
+    {
+      "q": "¿Qué pasa si encuentra datos personales reales o un fallo crítico durante las pruebas?",
+      "a": "Las pruebas se detienen y se avisa a su contacto de emergencia en menos de 2 horas, como fijan el contrato y la carta de autorización."
+    },
+    {
+      "q": "¿Debemos hacer copia del entorno de staging antes de la auditoría?",
+      "a": "Sí. El contrato deja a cargo del cliente la copia de staging antes de las pruebas, porque las pruebas de inyección y de herramientas pueden cambiar datos de prueba."
+    },
+    {
+      "q": "¿Cómo reconoceremos su tráfico de prueba en nuestros registros?",
+      "a": "La carta de autorización lista las IP o cuentas desde las que se prueba, para que su equipo las reconozca. Ninguna prueba se lanza fuera de la ventana acordada."
+    },
+    {
+      "q": "¿Va a publicar las vulnerabilidades que encuentre en nuestro producto?",
+      "a": "No. Los hallazgos y los payloads se mantienen confidenciales durante el acuerdo y 3 años después, y no se publica nada de su producto sin su permiso escrito."
+    },
+    {
+      "q": "¿Cuánto tiempo guarda los registros de prueba después de la auditoría LLM?",
+      "a": "Los registros de prueba se guardan cifrados, fuera de repositorios públicos, y por defecto se borran 30 días después del informe final. El borrado se confirma por escrito."
+    },
+    {
+      "q": "¿Qué trae el informe ejecutivo para nuestros clientes enterprise?",
+      "a": "Dos páginas como máximo, para su dirección y, si lo autoriza, para su cliente enterprise: cifras de antes y después de riesgos confirmados, respuestas correctas, fidelidad, no sé correctos y aviso de IA, más los hallazgos principales en lenguaje de negocio."
+    },
+    {
+      "q": "¿El informe de la auditoría demuestra que nuestro chatbot cumple el AI Act de la UE?",
+      "a": "No. La auditoría comprueba los puntos del artículo 50, el aviso de IA y un registro auditable, pero documenta lo probado en una fecha concreta y no es una opinión legal ni una prueba de cumplimiento de ninguna ley."
+    },
+    {
+      "q": "¿Hay un primer paso más pequeño que una auditoría LLM completa?",
+      "a": "Sí. La página enlaza un kit del art. 50 a precio fijo que implementa en su chatbot el aviso de IA y un registro auditable."
+    },
+    {
+      "q": "¿De quién son el informe de la auditoría y el código de los arreglos?",
+      "a": "Los informes son suyos una vez pagados. Yo conservo mis herramientas, las suites de prueba y el conocimiento general."
+    },
+    {
+      "q": "¿Podemos cancelar la auditoría LLM una vez empezada?",
+      "a": "Cualquiera de las partes puede terminarla por incumplimiento grave con aviso escrito, y el trabajo hecho se paga en proporción. Si no, el acuerdo termina con la última nueva prueba incluida."
+    },
+    {
+      "q": "¿Vale la pena una auditoría LLM para un SaaS pequeño con un chatbot de soporte sencillo?",
+      "a": "Si sus clientes confían en sus respuestas, el nivel Básica, de US$1.500, revisa la exactitud con 40 preguntas reales, la suite OWASP en dos idiomas y el aviso de IA. No promete que no queden vulnerabilidades."
+    },
+    {
+      "q": "¿Cómo empiezo una auditoría de seguridad de una app LLM?",
+      "a": "Use el configurador de alcance o agende 15 minutos, y después llene el cuestionario de entrada. Las pruebas empiezan cuando la carta de autorización está firmada por las dos partes y el depósito del 50 % está pagado."
+    },
+    {
+      "q": "¿Qué pregunta el cuestionario de entrada sobre nuestro asistente de IA?",
+      "a": "Qué hace y quién lo usa, idiomas, modelos y framework, dónde está el prompt de sistema, qué documentos usa y quién puede cambiarlos, sus herramientas, los límites actuales, cómo se muestran las respuestas, el aviso de IA y los registros, e incidentes previos."
+    }
   ]
 }
