@@ -14,7 +14,7 @@
 **Asunto:** {{producto}}'s assistant and your next enterprise security questionnaire
 > Hi {{nombre}}, I saw {{producto}} has an AI assistant that {{lo_que_hace}}, and that you sell to companies like {{logo}}. Their security questionnaires now ask about prompt injection and data leaks between users.
 > I do fixed-price audits of LLM apps in staging: an OWASP LLM Top 10 suite, accuracy on your real users' questions, code fixes and a re-test. You can see a full public example on my own deliberately vulnerable app, including the run where my own fix made things worse: {{url_p3}}
-> If useful, a 15-minute scoping call. If not, reply "no" and I won't write again. — Jeremy López · Jeiperd Solutions · [postal address]
+> If useful, a 15-minute scoping call. If not, reply "no" and I won't write again. — Jeremy López · Jeiperd Solutions · Calle María Teresa Mirabal, Santo Domingo Este 11802, República Dominicana
 
 ## Correo · SaaS europeo sin aviso de IA (entrada por el art. 50)
 **Asunto:** {{producto}}: AI notice before the first message (AI Act Art. 50)
