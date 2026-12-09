@@ -1,5 +1,8 @@
 # N6 · Auditoría de seguridad y exactitud de apps de IA, a precio fijo
 
+> **¿Lo quieres hecho en tu negocio?** Este repositorio es la demo de un servicio de Jeiperd Solutions:
+> [Auditoría de seguridad LLM a precio fijo para chatbots y RAG, desde $1.500](https://jeiperd-servicios.vercel.app/es/auditoria-seguridad-llm/) · [English](https://jeiperd-servicios.vercel.app/llm-security-audit/)
+
 Servicio de auditoría para SaaS pequeños con chatbot o asistente RAG: **auditoría de exactitud + blindaje contra la inyección de instrucciones** en un solo paquete. Suite mapeada al OWASP Top 10 para aplicaciones LLM 2025, calidad con preguntas reales, art. 50 del AI Act, informe con el código de los arreglos y nueva prueba. En español e inglés. Se vende con la prueba técnica **PP3** (`pp03-auditoria-llm`).
 
 Página: https://n06-auditoria-llm-precio-fijo.vercel.app/es/auditoria-ia/ · English: https://n06-auditoria-llm-precio-fijo.vercel.app/llm-audit/
